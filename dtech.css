@@ -1,0 +1,39 @@
+.portfolio-item {
+  position: relative;
+  cursor: pointer;
+}
+
+.portfolio-item img,
+.portfolio-item video {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.portfolio-item:hover img,
+.portfolio-item:hover video {
+  transform: scale(1.05);
+}
+
+/* Lightbox (popup) */
+.lightbox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.lightbox img,
+.lightbox video {
+  max-width: 90%;
+  max-height: 80%;
+  border-radius: 10px;
+}
